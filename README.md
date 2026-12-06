@@ -574,6 +574,7 @@ add packages to the list.
 - [muiCharts](https://github.com/lgnbhl/muiCharts) - MUI X Charts for Shiny apps and Quarto, a set of React chart components including bar, line, pie, scatter, gauge, radar, and sparkline charts.
 - [controlcharts](https://github.com/aus-doh-safety-and-quality/controlcharts) - Interactive funnel plots and statistical process control charts.
 - [ggsql-r](https://github.com/posit-dev/ggsql-r) - Grammar of graphics for SQL, with knitr and Shiny output bindings.
+- [Spada](https://github.com/lgschuck/spada) - Spada provides a ‘shiny’ application with a user-friendly interface for interactive data analysis.
 
 ### Scatterplot
 
