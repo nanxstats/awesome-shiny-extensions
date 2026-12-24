@@ -1077,6 +1077,7 @@ add packages to the list.
 - [py-shiny-validate](https://github.com/posit-dev/py-shiny-validate) - Input validation for Shiny for Python applications.
 - [shinymedia](https://github.com/posit-dev/shinymedia) - UI controls for recording video clips and playing audio media.
 - [py_shiny_semantic](https://github.com/Appsilon/py_shiny_semantic) - Create rich web applications in PyShiny using styles and components from Fomantic UI.
+- [shiny-plandalf](https://github.com/plandalf/shiny-plandalf) - Buy buttons, inline checkouts and deadline timers for Shiny for Python, using a Plandalf account.
 
 ### Python - Chat
 
